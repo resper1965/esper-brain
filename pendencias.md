@@ -9,3 +9,5 @@
 - [ ] Aceito: Alinhamento Reteste (Ness x PG) · vence 2026-11-30 · origem email (digestão 2026-11-27)
 
 - [ ] Aceito: Alinhamento Reteste (Ness x PG) · vence 2026-11-30 · origem email (digestão 2026-11-27)
+
+- [ ] Aceito: Reteste de intrusão (Ness x PG) · vence 2026-12-14 · origem email (digestão 2026-12-01)
