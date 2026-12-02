@@ -1,36 +1,33 @@
 # Hot
 
-_Atualizado em 2026-12-01 06:30 pela digestão. Fontes que falharam: promessas_candidatas (esper.ws, gmail); olhar_a_frente (notas-nibo em espera)._ 
+_Atualizado em 2026-12-02 06:30 pela digestão. Fontes que falharam: contas resper@esper.ws e resper@gmail.com (promessas)._
 
 ## Hoje
-- 09:00 Família Almeida: post de Júlio no LinkedIn
+- 10:00 compromisso sem título (ness)
+- 12:00 compromisso sem título (ness)
+- 21:00 compromisso sem título (ness)
 
 ## Próximos 7 dias
-- 01/12 Família Almeida: post de Júlio no LinkedIn
-- 05/12 Caixa previsto negativo · finanças
-- 05/12 Pagar Carla: reembolso Gigi $3.496,02 · atividade
-- 08/12 Família Almeida: post de José Geraldo no LinkedIn
+- 03/12 12:00 Review IH patching and remediation process for HCA
+- 08/12 09:00 Família Almeida: post de José Geraldo no LinkedIn
+- 08/12 ChatGPT Business renova (ness e bekaa)
+- 09/12 11:00 SASE Ágil (webinar)
+- 5 temas de patrimônio sem próximo passo
 
 ## Esperando o Ricardo
-- n.360 SLO produção violado (p95 977ms) · origem email
-- Migration google-ness — mailbox com problema · origem email
-- Certificado Let's Encrypt www.bekaa.eu fora do padrão · origem email
-- Datto EDR/AV expira 31/12 — renovar · origem email
-- Reteste intrusão PG agendado 14/12 · origem email
-- OpenRouter crédito baixo · origem email
-- Google Workspace novas políticas API/IA a partir fev/2027 · origem email
-- Cloudflare Observability mudança preços · origem email
-- Responder Daniel Ajzen no Teams · origem teams
-- Responder Agnaldo Nascimento Silva no Teams · origem teams
-- Responder Thiago Bertuzzi no Teams · origem teams
-- Responder Monica Yoshida no Teams · origem teams
-- Responder Ismael Araujo no Teams · origem teams
+- n.360: SLO de produção violado (prioridade 3) · origem email
+- Alacer: pedido de cotação de cibersegurança (Daniel Ajzen encaminhou) · origem email
+- Beatriz (JDrassi): RES Second Brain · origem email
+- Migration batch google-ness: 1 mailbox com problema, precisa aprovação · origem email
+- ChatGPT Business renova 08/12, decidir confirmação · origem email
+- Teams: Agnaldo Nascimento Silva (desde 27/11), Thiago Bertuzzi, Monica Yoshida, Daniel Ajzen (passaram do prazo), Ismael Araujo · origem teams
+- 5 pedaços na entrada esperando organizar (mais antigo 30/11)
 
 ## Prazos e vencimentos (até 14 dias)
-- 01/12 Família Almeida: post Júlio LinkedIn
-- 05/12 Caixa previsto negativo · finanças
-- 05/12 Pagar Carla: reembolso Gigi $3.496,02 · atividade
-- 10/12 Pior caixa previsto (-R$ 20.573) · finanças
+- 05/12 Pagar Carla: reembolso despesas Giovanna [atividade 18]
+- 05/12 Pagar Pet a Porter (banhos da Cookie) [atividade 20]
+- 14/12 Reteste de intrusão (Ness x PG) [pendencias]
+- vencidas: Ligar pro contador (07/11), marcar consulta psiquiatra (25/11) [atividades 6 e 17]
 
 ## Documentos novos (ontem)
 - nada
