@@ -9,7 +9,7 @@ frente: ""
 holding: ""
 estado: ativo            # ativo | parado | concluído
 apelidos: [giovanna, gigi, filhas]
-proximo_passo: ""
+proximo_passo: "pagar reembolso à Carla (sugestão)"
 prazo:                   # AAAA-MM-DD
 pessoas: []
 ligacoes: []             # paperless:N, gabi-finance projeto:N
