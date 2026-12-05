@@ -1,41 +1,33 @@
 # Hot
 
-_Atualizado em 2026-12-04 06:30 pela digestão. Fontes que falharam: contas esper.ws e gmail nas promessas (leitura falhou)._
+_Atualizado em 2026-12-05 06:30 pela digestão. Fontes que falharam: promessas_candidatas (resper@esper.ws e resper@gmail.com sem leitura)._
 
 ## Hoje
-- 10:00 compromisso sem título (ness)
-- 11:00 compromisso sem título (ness)
-- 12:00 compromisso sem título (ness)
-- 13:00 compromisso sem título (ness)
+- nada
 
 ## Próximos 7 dias
-- 07/12 10:00 e 12:00 compromissos sem título (ness)
-- 08/12 09:00 Família Almeida: post de José Geraldo no LinkedIn (bekaa)
-- 08/12 proposta de reunião n.law com J.D.Rassi (Beatriz), 10h30, aguardando confirmação
-- 09/12 11:00 webinar SASE Ágil
-- 11/12 10:00, 11:00, 12:00, 14:00 compromissos sem título (ness)
-
-## Esperando o Ricardo
-- Thiago Bertuzzi no Teams, sem resposta desde 30/11 (passou do prazo) · origem teams
-- Monica Yoshida no Teams, sem resposta desde 03/12 (passou do prazo) · origem teams
-- Ismael Araujo e Agnaldo Nascimento Silva no Teams, recentes · origem teams
-- Alupar (iribeiro): acesso ao RM via Webservice SOAP para o Datalake · origem email
-- Dajzen: Alacer, cotação de cibersegurança · origem email
-- Omie: NESS, contrato com NFS-e rejeitada · origem email
-- Nibo: novos documentos ISS da Bekaa (protocolo 103381-1/26) · origem email
-- Migration batch google-ness: relatório de migração · origem email
-- Claude: computador registrado na conta (confirmar que foi você) · origem email
-- Caixa: código de validação de login (confirmar que foi você) · origem email
-- Google Cloud DNS: revisar CNAME/ANY antes de 05/01/2027 · origem email
+- 07/12 10:00 e 12:00 compromissos sem título (agenda ness)
+- 08/12 09:00 Família Almeida: post de José Geraldo no LinkedIn
+- 08/12 10:30 n.law na J.D.Rassi: próximos passos (Teams)
+- 09/12 11:00 SASE Ágil (webinar)
+- 07/12 caixa projetado fica negativo; mínimo -R$ 18.337,88 em 15/12
 - 1 pedaço esperando organizar na entrada (desde 30/11)
 
+## Esperando o Ricardo
+- Notificação extrajudicial Peck Adv (concorrência desleal, plataforma SARA), chegou em ness e bekaa; ness já respondeu em 04/12 · origem email
+- Notificação extrajudicial de cobrança cloud8, Ionic Health, NFs 38497 e 38909 · origem email
+- Alacer: pedido de cotação de cibersegurança (FDA 510(k)) · origem email
+- Alya Construtora: atualização anual de dados do fornecedor · origem email
+- Migração google-ness: caixa com problema pede aprovação · origem email
+- Teams: Thiago Bertuzzi (desde 30/11, passou do prazo) · origem teams
+- Teams: Agnaldo Nascimento Silva (desde 03/12, passou do prazo) · origem teams
+- Teams: Daniel Ajzen e Monica Yoshida (04/12) · origem teams
+- Atividades vencidas: ligar pro contador; consulta psiquiatra; pagar Thiago (personal) · origem promessa
+
 ## Prazos e vencimentos (até 14 dias)
-- 05/12 Pagar Carla: reembolso despesas Giovanna [atividade 18]
-- 05/12 Pagar Pet a Porter Cris, 4 banhos da Cookie [atividade 20]
-- 07/11 vencida: ligar pro contador [atividade 6]
-- 25/11 vencida: marcar consulta com psiquiatra (receita) [atividade 17]
-- 14/12 Reteste de intrusão (Ness x PG) [pendência]
-- sem data: 7 atividades de baixar invoices e passaporte [atividades]
+- 05/12 Pagar Carla: reembolso Giovanna [giovanna-despesas-e-aluguel]
+- 05/12 Pagar Pet a Porter (4 banhos, R$ 320,00)
+- 14/12 Reteste de intrusão (Ness x PG) [pendencias]
 
 ## Documentos novos (ontem)
 - nada
